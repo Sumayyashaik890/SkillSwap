@@ -1,0 +1,51 @@
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+}
+
+.leaderboard-row.is-me { border-color: var(--primary-light); box-shadow: var(--shadow-glow-primary); }
+
+.rank-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.rank-badge.rank-top { background: linear-gradient(135deg, var(--teach), #e08a00); color: #1a1006; }
+
+.leaderboard-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.leaderboard-info { flex: 1; min-width: 0; }
+
+.leaderboard-stats { text-align: right; flex-shrink: 0; }
+.leaderboard-xp { font-size: 1.1rem; font-weight: 700; color: var(--primary-light); }
+
+@media (max-width: 560px) {
+  .leaderboard-row { flex-wrap: wrap; }
+  .leaderboard-stats { width: 100%; text-align: left; margin-top: 0.5rem; }
+}

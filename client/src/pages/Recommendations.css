@@ -1,0 +1,27 @@
+.match-grid { margin-top: 2rem; }
+
+.match-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.match-score-ring {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-glow-primary);
+}
+
+.match-score-value { font-size: 1.15rem; font-weight: 700; color: var(--text-light); }
+.match-score-label { font-size: 0.6rem; color: var(--text-faint); text-transform: uppercase; }
+
+.match-skills { margin-top: 1.2rem; flex: 1; }

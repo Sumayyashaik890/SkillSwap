@@ -1,0 +1,20 @@
+.profile-layout { margin-top: 2rem; align-items: start; }
+
+.profile-details p { margin-bottom: 0.8rem; color: var(--text-dim); }
+.profile-details strong { color: var(--text-light); }
+
+.rep-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.rep-value {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--primary-light);
+}
+
+@media (max-width: 480px) {
+  .rep-stats { gap: 1.2rem; }
+}

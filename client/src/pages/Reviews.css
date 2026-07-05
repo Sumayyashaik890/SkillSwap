@@ -1,0 +1,15 @@
+.review-page { max-width: 640px; }
+
+.star-row {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.star-btn {
+  font-size: 1.6rem;
+  color: var(--border-strong);
+  transition: color 0.15s, transform 0.15s;
+}
+
+.star-btn.active { color: var(--teach); }
+.star-btn:hover { transform: scale(1.15); }

@@ -1,0 +1,19 @@
+.session-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.session-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 720px) {
+  .session-card { flex-direction: column; align-items: flex-start; }
+  .session-actions { width: 100%; }
+}
